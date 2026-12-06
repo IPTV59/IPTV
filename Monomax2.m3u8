@@ -1,4 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2700000
+http://lookontv.net:2095/play/live.php?mac=10:27:BE:2F:26:56&stream=811304&extension=m3u8
 http://lookontv.net:2095/live/hcUaDnDz/bwi5GuCFKw/115758.m3u8
