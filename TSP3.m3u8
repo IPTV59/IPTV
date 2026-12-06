@@ -2,5 +2,7 @@
 #EXT-X-VERSION:3
 #EXT-X-ALLOW-CACHE:YES
 #EXT-X-STREAM-INF:BANDWIDTH=2496000,CODECS="avc1.77.30,mp4a.40.2",RESOLUTION=1280x720
+http://lookontv.net:2095/play/live.php?mac=10:27:BE:2F:26:56&stream=115537&extension=m3u8
+http://lookontv.net:2095/play/live.php?mac=10:27:BE:2F:26:56&stream=115538&extension=m3u8
 http://lookontv.net:2095/live/hcUaDnDz/bwi5GuCFKw/115537.m3u8
 http://lookontv.net:2095/live/hcUaDnDz/bwi5GuCFKw/115538.m3u8
